@@ -6,7 +6,6 @@
   <component name="ChangeListManager">
     <list default="true" id="85ebd190-1473-4b36-a94d-bd632f0a1da4" name="Changes" comment="add branch message">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/kotlin/task01/Main.kt" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/kotlin/task01/Main.kt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -44,7 +43,14 @@
     &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;
   }
 }</component>
-  <component name="RunManager" selected="Kotlin.GuardKt">
+  <component name="RunManager" selected="Kotlin.BestiaryKt">
+    <configuration name="BestiaryKt" type="JetRunConfigurationType" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="task01.BestiaryKt" />
+      <module name="praktika-kochneva.main" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="GuardKt" type="JetRunConfigurationType" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="task01.GuardKt" />
       <module name="praktika-kochneva.main" />
@@ -66,13 +72,6 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="SmithKt" type="JetRunConfigurationType" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="SmithKt" />
-      <module name="praktika-kochneva.main" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
     <configuration name="TournamentKt" type="JetRunConfigurationType" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="task01.TournamentKt" />
       <module name="praktika-kochneva.main" />
@@ -82,11 +81,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Kotlin.BestiaryKt" />
         <item itemvalue="Kotlin.GuardKt" />
         <item itemvalue="Kotlin.MainKt (1)" />
         <item itemvalue="Kotlin.TournamentKt" />
         <item itemvalue="Kotlin.SmithKt (1)" />
-        <item itemvalue="Kotlin.SmithKt" />
       </list>
     </recent_temporary>
   </component>
