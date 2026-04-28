@@ -6,7 +6,6 @@
   <component name="ChangeListManager">
     <list default="true" id="85ebd190-1473-4b36-a94d-bd632f0a1da4" name="Changes" comment="add branch message">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/kotlin/task01/Bestiary.kt" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/kotlin/task01/Bestiary.kt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/kotlin/task01/Main.kt" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/kotlin/task01/Main.kt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />

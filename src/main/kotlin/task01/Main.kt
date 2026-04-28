@@ -73,6 +73,45 @@ fun canUseSkill(hp: Int, mana: Int) {
     }
 }
 
+fun attackByClass(heroClass: String) {
+    when (heroClass) {
+        "Лучница" -> println("выпускает град стрел!")
+        "воин" -> println("наносит мощный удар мечом!")
+        "маг" -> println("проклинает врага заклинанием!")
+        else -> println("атакует как может")
+    }
+}
+
+fun heroTier(level: Int) {
+    when (level) {
+        in 1..4 -> println("Тир: новичок")
+        in 5..9 -> println("Тир: обычный")
+        in 10..19 -> println("Тир: редкий")
+        in 20..29 -> println("Тир: эпический")
+        else -> println("Тир: мифический")
+    }
+}
+
+fun getHeroTitle(level: Int): String {
+    return when {
+        level >= 25 -> "владыка рун"
+        level >= 15 -> "страж порядка"
+        level >= 10 -> "опытный следопыт"
+        else -> "юный искатель"
+    }
+}
+
+fun battleOutcome(hp: Int, enemyHp: Int, mana: Int) {
+    when {
+        hp <= 0 -> println("поражение: герой пал в бою!")
+        enemyHp <= 0 -> println("победа: враг поврежден!")
+        hp > 0 && mana >= 30 -> println("бой продолжается: ультимативная атака доступна!")
+        hp > 0 && mana < 30 -> println("бой продолжается: экономь ману!")
+        else -> println("неизвестный исход...")
+
+    }
+}
+
 fun main() {
     println("КАРТОЧКА ГЕРОЯ")
     printWelcome()
@@ -106,5 +145,17 @@ fun main() {
     canUseSkill(80, 30)
     canUseSkill(80, 5)
     canUseSkill(0, 50)
+    attackByClass("лучница")
+    attackByClass("маг")
+    attackByClass("Воин")
+    heroTier(3)
+    heroTier(12)
+    heroTier(25)
+    val title = getHeroTitle(15)
+    println("звание: $title")
+    battleOutcome(50, 0, 20)
+    battleOutcome(10, 30, 50)
+    battleOutcome(0, 80, 100)
     println("КОНЕЦ КАРТОЧКИ")
+
 }
