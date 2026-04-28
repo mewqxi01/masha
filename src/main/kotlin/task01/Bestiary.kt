@@ -64,6 +64,9 @@ fun encounterAssessment(power: Int, hasGold: Boolean, companions: Int) {
     println()
 }
 
+
+
+
 fun main() {
     println("-" .repeat(60))
     println("БЕСТИАРИЙ: КЛАССИФИКАЦИЯ СУЩЕСТВ")
